@@ -1,8 +1,8 @@
 :root {
   --navy: #0d2a43;
   --turquoise: #0f7c8a;
-  --sand: #f6f1e8;
-  --line: #e2dbcf;
+  --fondo: #ffffff;
+  --line: #eceef1;
   --muted: #5c6b78;
 }
 
@@ -11,7 +11,7 @@
 body {
   margin: 0;
   padding: 0 20px 64px;
-  background: var(--sand);
+  background: var(--fondo);
   color: var(--navy);
   font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
   line-height: 1.65;
@@ -64,7 +64,7 @@ th, td {
   vertical-align: top;
 }
 
-th { background: #fbf8f3; }
+th { background: #f5f6f8; }
 
 nav.pie {
   max-width: 720px;
